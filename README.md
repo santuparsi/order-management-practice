@@ -91,3 +91,4 @@ Days 8–12: Reuse the same containerized application in Kubernetes and Helm.
 
 Official build prerequisites: https://docs.spring.io/spring-boot/3.5/system-requirements.html
 This is an educational project, not a production-ready service.
+printf '\nThe service supports customer order tracking.\n' >> README.md
